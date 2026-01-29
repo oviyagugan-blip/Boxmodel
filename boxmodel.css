@@ -1,0 +1,60 @@
+.p1{
+color: #ff0000;
+border: 15px solid #0bca51;
+background-image: url(primevideo.png);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+height: 50%;
+width: 50%;
+padding: 40px;
+    }    
+    
+.p2{
+    color: #ff0000;
+    border: 15px solid #600606;
+    background-image: url(netflix.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+height: 50%;
+width: 50%;
+padding: 40px;
+} 
+
+.p3{
+    color: #ff0000;
+    border: 15px solid rgb(132, 36, 103);
+    background-image: url(Zee5.jpeg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+height: 50%;
+width: 50%;
+padding: 40px;
+
+}
+
+.p4{
+    color: #ff0000;
+    border: 15px solid hsl(75, 71%, 45%);
+    background-image: url(sonyliv.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+height: 50%;
+width: 50%;
+padding: 40px;
+}
+
+.p1{
+    margin: 50px;
+}
+
+.p2{
+    margin-left: 80px;
+}
+
+.p3{
+    margin-right: 50px;
+}
